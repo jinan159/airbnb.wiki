@@ -1,4 +1,11 @@
-## Story
+# Backlog notion URL
+
+- FE : https://branch-throat-8af.notion.site/8f2ec2e92b624d0c9cab41bd26adea56?v=4136f6370b2843c2821f8bc3174f424b
+- BE : https://branch-throat-8af.notion.site/fc2c324933144dcb929e033fd8c15273?v=9258c1fbe4164273bfbf193d0018697e
+
+<!--
+
+# Story
 
 No|Story|Page
 --|-----|----
@@ -16,3 +23,5 @@ No|Story|Page
 8|선택한 조건을 바탕으로 한 상세 가격표가 모달창에 표시된다. |숙소
 8-1|모든 조건이 선택되지 않았을 경우 모달창에서 선택을 완료한 뒤 상세 가격 정보가 표시된다. |숙소
 9| 예약 모달창에서 예약하기 버튼을 누르면 예약이 완료된다. |숙소
+
+-->
