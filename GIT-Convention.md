@@ -1,5 +1,5 @@
 ## 브랜치 전략
-![브랜치 전략](https://user-images.githubusercontent.com/77577858/163749937-3765feec-4fcf-493f-8152-565a0b960cef.png)
+
 ## 커밋 컨벤션
 |태그 이름|설명|
 |:-:|:-:|
