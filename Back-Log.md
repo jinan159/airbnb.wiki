@@ -1,7 +1,7 @@
 # Backlog notion URL
 
-- FE : https://branch-throat-8af.notion.site/8f2ec2e92b624d0c9cab41bd26adea56?v=4136f6370b2843c2821f8bc3174f424b
-- BE : https://branch-throat-8af.notion.site/fc2c324933144dcb929e033fd8c15273?v=9258c1fbe4164273bfbf193d0018697e
+- FE : https://www.notion.so/8f2ec2e92b624d0c9cab41bd26adea56?v=4136f6370b2843c2821f8bc3174f424b
+- BE : https://www.notion.so/fc2c324933144dcb929e033fd8c15273?v=9258c1fbe4164273bfbf193d0018697e
 
 <!--
 
