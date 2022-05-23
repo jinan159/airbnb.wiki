@@ -1,6 +1,5 @@
 ## 브랜치 전략
-![branch flow](https://user-images.githubusercontent.com/77577858/169731518-433a1c15-cf1c-4163-bf2a-1bfb89d52794.jpg)
-
+![branch flow](https://user-images.githubusercontent.com/77577858/169772571-14e19d7f-e4d2-4825-88c3-0662ef6c5d45.jpg)
 
 ## 커밋 컨벤션
 |태그 이름|설명|
