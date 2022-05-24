@@ -1,6 +1,21 @@
 ## 브랜치 전략
-![branch flow](https://user-images.githubusercontent.com/77577858/169772571-14e19d7f-e4d2-4825-88c3-0662ef6c5d45.jpg)
+![image](https://user-images.githubusercontent.com/45728407/169964836-d6b2bb27-3828-4bcd-b7df-2313a3b55383.png)
 
+> ① feature 브랜치 생성시에는 항상 `최신 소스` 를 기준으로 생성한다.<br>
+> 만약 기존에 작업중인 feature 가 `과거 소스` 기준이라면, `최신 소스` 기준으로 rebase 후 Merge 한다.
+> - 작업흐름
+>   - 1. feature 개발
+>   - 2. 개발 완료 후 테스트
+>   - 3. 자신이 feature 브랜치를 생성한 이후, `fe` 또는 `be` 브랜치에 반영된 내용이 있는지 확인
+>     - 있음) feature 브랜치를 `fe` 또는 `be` 브랜치 기준으로 **rebase** 후 merge(내부 PR)
+>     - 없음) `fe` 또는 `be` 브랜치로 merge(내부 PR)
+> 
+> ② 배포 진행 시, `FE` 또는 `BE` 브랜치에서, `deploy-fe` 또는 `deploy-be` 로 Squash Merge<br>
+> (fe 팀 배포가 필요할 경우 `deploy-fe` 로 PR 해주시면, be 에서 Squash Merge 하여 운영 서버에 반영할 예정)
+
+<!--
+![branch flow](https://user-images.githubusercontent.com/77577858/169772571-14e19d7f-e4d2-4825-88c3-0662ef6c5d45.jpg)
+-->
 ## 커밋 컨벤션
 |태그 이름|설명|
 |:-:|:-:|
