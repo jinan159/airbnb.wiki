@@ -8,6 +8,7 @@
 <h1>🧾 회의록</h1>
   <ul>
     <li><a href="https://github.com/jinan159/airbnb/wiki/2022-05-23-회의록">2022-05-23 회의록</a></li>
+    <li><a href="https://github.com/jinan159/airbnb/wiki/2022-05-24-회의록">2022-05-24 회의록</a></li>
   </ul>
 <h1>📄 문서</h1>
   <ul>
