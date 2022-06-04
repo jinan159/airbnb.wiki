@@ -19,4 +19,6 @@
   <ul>
     <li><a href="https://github.com/jinan159/airbnb/wiki/GIT-Convention">Git Convention</a></li>
     <li><a href="http://airbnb-alb-ap-northeast-2-668068179.ap-northeast-2.elb.amazonaws.com/docs/index.html">API Document</a></li>
+    <li><a href="https://github.com/jinan159/airbnb/wiki/프로젝트-배포-방법">프로젝트 배포 방법</a></li>
+
   </ul>
