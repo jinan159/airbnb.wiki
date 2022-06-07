@@ -14,6 +14,7 @@
   <ul>
     <li><a href="https://github.com/jinan159/airbnb/wiki/2022-05-24-스크럼">2022-05-24</a></li>
     <li><a href="https://github.com/jinan159/airbnb/wiki/2022-05-31-스크럼">2022-05-31</a></li>
+    <li><a href="https://github.com/jinan159/airbnb/wiki/2022-06-07-스크럼">2022-06-07</a></li>
   </ul>
 <h1>📄 문서</h1>
   <ul>
